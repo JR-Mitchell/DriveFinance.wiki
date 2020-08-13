@@ -1,0 +1,152 @@
+## Payments
+
+This is a more in-depth look at the "Payments" Google Drive file.
+If you are unfamiliar with the concept of payments in DriveFinance, I would recommend first reading [this](https://github.com/OneSlightWeirdo/DriveFinance/wiki/General-concepts#Payments).
+
+A line in the "Payments" file will be one of five things:
+
+1. A [blank line](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Blank-lines)
+2. A [payment](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Payment-lines)
+3. A [comment](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Comment-lines)
+4. A [shortcut](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Shortcut-lines)
+5. A [control tag](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Control-tags)
+
+### Blank lines
+
+Blank lines do nothing, and are ignored during processing.
+
+Example line:
+```
+
+```
+
+### Payment lines
+
+Payment lines are used to write about a payment (either a purchase or a transfer) that you have made
+
+A purchase takes the form:
+```
+£(amount) spent on (item) paid by (account)
+```
+
+A transfer takes the form:
+```
+£(amount) transferred from (sender) to (recipient)
+```
+
+Example lines:
+```
+£3.72 spent on bus fare paid by cash
+£20 transferred from card to Keith
+```
+
+#### Good practice: naming consistency
+
+Note that it is good to be consistent with naming, as an input such as
+```
+£15 spent on games paid by card
+£12.10 spent on video games paid by credit card
+```
+will lead to DriveFinance assuming "card" and "credit card" are two completely different, unrelated accounts,
+and that "games" and "video games" are two unrelated categories that money can be spent on.
+
+#### Payments with default accounts
+
+If a default payment account was set up during setup, a line of the form:
+```
+£(amount) spent on (item)
+```
+will come out of this defaultaccount.
+
+Similarly, if default transfer accounts are set up, the following forms are available:
+```
+#Transfers "amount" from "account" to default receiving account
+£(amount) transferred from (account)
+#Transfers "amount" from default sending account to "account"
+£(amount) transferred to (account)
+#Transfers "amount" from default sending account to default receiving account
+£(amount) transferred
+#Transfers "amount" from default sending account to default receiving account
+£(amount) taken out
+```
+
+### Comment lines
+
+Comment lines, starting with the "#" character, allow you to add text that will be ignored during processing.
+Comments can also be added at the end of any other line, and all text after the "#" will be ignored during processing.
+
+Example lines:
+```
+#I do nothing!
+£18.20 spent on music #That CD cost an arm and a leg!
+```
+
+### Shortcut lines
+
+If you are unfamiliar with the concept of shortcuts in DriveFinance, I would recommend first reading [this](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Shortcuts).
+Once you have set up a shortcut, any line featuring exclusively that shortcut will be interpreted as the shortcut payment command.
+
+Example lines:
+```
+*top up #Where *top up has been set up as a shortcut in the Shortcuts Drive file
+*morning coffee #Where *morning coffee has been set up as a shortcut in the Shortcuts Drive file
+```
+
+### Control tags
+
+Control tags are bits of text enclosed in square brackets, e.g `[command]`.
+These give particular information to DriveFinance during processing.
+
+#### The `[timestamp of last calculation]` tag
+
+This tag is automatically generated at the very top of the document whenever DriveFinance updates it.
+This tag should never be removed, nor should any text be written before it, and the user should not write this tag anywhere else in the file.
+
+#### The `[datenow]` tag
+
+This tag tells DriveFinance the date that payments were made on.
+These tags are formatted
+```
+[datenow: DD/MM/YY]
+```
+and all payments after a `[datenow]` tag will be recorded as occuring on the date given, unless another `[datenow]` tag is given.
+
+Example lines:
+
+```
+[datenow: 22/03/19]
+£5 spent on presents paid by card #Bought this on the 22nd
+£20 transferred from card to Amy #Sent Amy this money on the 22nd
+[datenow: 27/05/20]
+*top up #The 27th is the most recent [datenow] tag, and so DriveFinance knows I topped up on this day
+```
+
+One `[datenow]` tag is automatically generated at the very top of the document whenever DriveFinance updates it.
+The user should not remove this top tag, but should feel free to add further `[datenow]` tags below it to ensure their payments are recorded for the correct date.
+
+#### The `[send]` tag
+
+This tag tells DriveFinance to confirm a group of payments, storing them permanently into a `.h5` database and removing them from the "Payments" file.
+When the `[send]` tag is added, all payments **above** it will be removed from the file and a modified Payments file will be uploaded to the Drive, containing a fresh `[timestamp of last calculation]` tag and all the lines below the `[send]` tag.
+Once a `[send]` tag has been added, no further modifications should be made to the "Payments" file, as these may be overwritten when the updated file is uploaded.
+
+Example lines:
+
+Before running `run.py` at 12:30
+
+```
+[timestamp of last calculation: 12:00:00]
+[datenow: 22/03/19]
+£5 spent on presents paid by card
+[send]
+£20 transferred from card to Keith
+```
+
+After running `run.py` at 12:30
+
+```
+
+[timestamp of last calculation: 12:30:00]
+[datenow: 22/03/19]
+£20 transferred from card to Keith
+```
