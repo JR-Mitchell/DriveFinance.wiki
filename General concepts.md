@@ -22,7 +22,7 @@ and look at the `[datenow]` tag to ensure payments are recorded on the correct d
 
 Luckily for you, I also bought coffee nearly every day from the same place whilst developing this.
 You can set up a payment shortcut using the drive file "[Shortcuts](https://github.com/OneSlightWeirdo/DriveFinance/wiki)".
-Once this is done, this shortcut (including the leading "*") can be used in the Payments and Scheduled files instead of writing out the full payment.
+Once this is done, this shortcut (including the leading "*"] can be used in the Payments and Scheduled files instead of writing out the full payment.
 
 ### I accidentally put a payment in wrong! What can I do?
 
@@ -35,12 +35,12 @@ For more information, see [the wiki page on command line arguments](https://gith
 
 If you store money in a bank, you might have one or multiple bank accounts.
 You may also keep a certain amount of money in cash, or have given a loan to a friend which they now owe you for.
-In the eyes of DriveFinance, these things are all the same - just a container that can have a certain amount of money (or debt) in it, and that transfers and payments can be made from.
+In the eyes of DriveFinance, these things are all the same - just a container that can have a certain amount of money (or debt] in it, and that transfers and payments can be made from.
 
 ### How can I set up an account?
 
 If it doesn't already exist, an account will be automatically created with an initial balance of £0 when it is used as the paying account for a purchase, or either the sender or receiver in a transfer.
-You can also manually set up an account (or change the initial balance for an account) in multiple ways:
+You can also manually set up an account (or change the initial balance for an account] in multiple ways:
 
 * Using the drive file "[Balances](https://github.com/OneSlightWeirdo/DriveFinance/wiki)"
 * Using the [--setup command line option](https://github.com/OneSlightWeirdo/DriveFinance/wiki)
@@ -81,7 +81,7 @@ For more information, view the [dedicated page on report configuration](https://
 ### How do I generate a report?
 
 Reports with the `autodo` tag set to `1` will automatically be generated and uploaded to the drive, unless the command line argument `-nr / --noreport` is used.
-Reports may also be manually generated and uploaded to the drive using the [--report command line option](https://github.com/OneSlightWeirdo/DriveFinance/wiki)..
+Reports may also be manually generated and uploaded to the drive using the [--report command line option](https://github.com/OneSlightWeirdo/DriveFinance/wiki).
 
 ### Boy, this report stuff sure is confusing. LaTeX? json files? function calls?
 

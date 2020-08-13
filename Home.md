@@ -1,10 +1,10 @@
 Welcome to the DriveFinance wiki!
 
 ## Using DriveFinance
-### (General concepts)[https://github.com/OneSlightWeirdo/DriveFinance/wiki]
-* (Payment)[https://github.com/OneSlightWeirdo/DriveFinance/wiki]
-* (Accounts)[https://github.com/OneSlightWeirdo/DriveFinance/wiki]
-* (Reports)[https://github.com/OneSlightWeirdo/DriveFinance/wiki]
+### [General concepts](https://github.com/OneSlightWeirdo/DriveFinance/wiki)
+* [Payment](https://github.com/OneSlightWeirdo/DriveFinance/wiki)
+* [Accounts](https://github.com/OneSlightWeirdo/DriveFinance/wiki)
+* [Reports](https://github.com/OneSlightWeirdo/DriveFinance/wiki)
 
 ### Input Drive files
 * Payments
