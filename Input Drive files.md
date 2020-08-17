@@ -150,3 +150,24 @@ After running `run.py` at 12:30
 [datenow: 22/03/19]
 £20 transferred from card to Keith
 ```
+
+## Shortcuts
+
+Shortcuts are a useful tool allowing you to more easily input payments that you regularly make.
+A shortcut in the Drive Shortcuts file consists of 2 parts: the shortcut __name__ and the shortcut __command__.
+
+The __name__ consists of the asterisk character (*) followed by any sequence of characters you please, except a colon (:).
+For instance, if you wished to create a shortcut for the bus fare you pay nearly every day, you could name it `*bus fare`.
+The __command__ is simply any payment command (see [payment lines](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Payment-lines)).
+In the Shortcuts file, you may simply write the name and then the command, separated by a colon, and then wherever you would previously have written out the full command, you can instead write the shortcut name (including the asterisk)
+
+Example lines:
+
+```
+#The below line sets up the '*top up' shortcut
+*top up:£10 spent on top up
+#The below line sets up the '*morning coffee' shortcut
+*morning coffee:£1.90 spent on coffee
+```
+
+
