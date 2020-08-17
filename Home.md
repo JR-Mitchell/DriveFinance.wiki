@@ -14,12 +14,13 @@ Apologies - this wiki is still under construction.
 * Scheduled
 
 ### [Command line arguments](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments)
-* -t, --tinker
-* -s, --setup
-* -nr, --noreport
-* -ni, --noinput
-* -r, --report
-* -f, --foldername
+* [-h, --help](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-h---help)    help message with details on all command line arguments
+* [-t, --tinker](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-t---tinker)    interface for calling commands to modify stored financial data
+* [-s, --setup](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-s---setup)    initial setup and easy access to other setup tools
+* [-r, --report](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-r-report---report-report)    generates and uploads financial report
+* [-nr, --noreport](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-nr---noreport)    suppresses the generation of financial reports
+* [-ni, --noinput](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-ni---noinput)    suppresses the reading of drive files
+* [-f, --foldername](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#-f-foldername---foldername-foldername)    runs commands on non-default drive folder
 
 ## Advanced topics
 * [Configuring reports](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Configuring-reports)

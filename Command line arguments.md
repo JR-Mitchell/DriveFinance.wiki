@@ -53,3 +53,7 @@ This argument and the --report argument cannot be used simultaneously.
 ### -ni, --noinput
 
 Suppresses the reading in of all files from the Google Drive.
+
+### -f FOLDERNAME, --foldername FOLDERNAME
+
+Runs all commands on the drive folder specified by FOLDERNAME rather than the default folder.
