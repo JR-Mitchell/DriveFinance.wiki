@@ -74,7 +74,7 @@ A report is a .pdf document, saved to your Google Drive, on which you can view a
 ### How do I set a report up?
 
 Both the [--setup](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#setup) and [--tinker](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Command-line-arguments#tinker) command line options provide access to report creation tools.
-For more information, view the [dedicated page on report configuration](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Report-config)
+For more information, view the [dedicated page on report configuration](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Configuring-reports)
 
 ### How do I generate a report?
 
