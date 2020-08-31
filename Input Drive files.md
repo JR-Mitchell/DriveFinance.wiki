@@ -151,6 +151,38 @@ After running `run.py` at 12:30
 £20 transferred from card to Keith
 ```
 
+## Balances
+
+The Balances file allows you to remotely set an initial balance for, or perform a discrepancy check for, an account.
+If you are unfamiliar with these ideas, I would recommend first reading [this](https://github.com/OneSlightWeirdo/DriveFinance/wiki/General-concepts#Accounts).
+
+A command in the Balances file consists of two parts: the __command name__ and the __command arguments__.
+In the file, the command name and arguments are separated by a colon, and the arguments are each separated by a comma; i.e 
+`command-name:arg1,arg2,arg3...`.
+There are two commands, the [`init` command](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#The-init-command) and the [`check` command](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#The-init-command)
+
+### The `init` command
+The `init` command sets the initial balance for an account.
+It takes two arguments:
+1. The name of the account to initialise
+2. The initial balance for this account
+
+Example line:
+```
+init:debit card,£50
+```
+
+### The `check` command
+The `check` command updates DriveFinance with the current real-world balance of an account, creating and/or deleting discrepancy payments if this balance differs from what DriveFinance has calculated the account balance to be.
+It takes two arguments:
+1. The name of the account to update the balance of
+2. The current real-world balance of the account
+
+Example line:
+```
+check:pocket change,£3.22
+```
+
 ## Shortcuts
 
 Shortcuts are a useful tool allowing you to more easily input payments that you regularly make.

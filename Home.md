@@ -9,7 +9,7 @@ Apologies - this wiki is still under construction.
 
 ### [Input Drive files](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files)
 * [Payments](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Payments)
-* Balances
+* [Balances](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Balances)
 * [Shortcuts](https://github.com/OneSlightWeirdo/DriveFinance/wiki/Input-Drive-files#Shortcuts)
 * Scheduled
 
